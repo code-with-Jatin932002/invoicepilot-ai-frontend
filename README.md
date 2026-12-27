@@ -29,6 +29,7 @@ npm run dev              # http://localhost:5180
 
 - Build: `npm ci && npm run build`, then serve `dist/` as static files.
 - Unknown paths must return `index.html`.
+- On Vercel, `vercel.json` does this and the next point. Change the backend address there if it moves. No environment variables are needed.
 - Forward `/api` to the backend, so both are on the same domain. The app calls `/api/v1`, and the login cookie only works on the same site.
 
 Never put a secret in the frontend. Everything in it is visible in the browser.
